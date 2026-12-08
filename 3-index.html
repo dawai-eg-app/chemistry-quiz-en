@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#5a1578"><title>Who Wins Chemistry - English</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:#f4f1ec;color:#222;font-size:19px;line-height:1.6}
+main{max-width:720px;margin:0 auto;padding:16px}h1{margin:.3em 0;color:#5a1578;font-size:30px}h2{color:#5a1578;font-size:22px}
+label{display:block;margin:10px 0;font-weight:700}select{display:block;width:100%;font:inherit;padding:10px;margin-top:4px;border-radius:8px;border:1px solid #889;background:#fff}
+button{font:inherit;cursor:pointer}.btn{background:#5a1578;color:#fff;border:0;border-radius:10px;padding:12px 20px;margin:8px 8px 8px 0}.btn.sec{background:#fff;color:#5a1578;border:1px solid #5a1578}
+.opt{display:flex;gap:10px;width:100%;text-align:left;background:#fff;border:2px solid #cdd;border-radius:10px;padding:10px 12px;margin:8px 0;color:#222}.opt .l{font-weight:700;color:#5a1578;min-width:1.5em}
+.opt.r{background:#dff3df;border-color:#2a7a2a}.opt.w{background:#fbdcdc;border-color:#b33}.opt.d{opacity:.55}
+.fb{border-radius:10px;padding:10px 14px;margin:10px 0}.fb.r{background:#e8f6e8}.fb.w{background:#fdeaea}.fb p{margin:.3em 0}
+.bar{height:8px;background:#ddd;border-radius:4px;overflow:hidden}.bar div{height:100%;background:#5a1578}.src{color:#666;font-size:15px;margin:6px 0}.flag{background:#fde8e8;border:2px solid #b3402e;color:#7c2413;border-radius:10px;padding:8px 12px;margin:8px 0;font-weight:700}
+.stem{font-size:21px;font-weight:700}sub,sup{font-size:.7em}.note{background:#fff3c4;padding:10px;border-radius:8px;font-size:16px;margin-top:16px}
+@keyframes pop{0%{transform:scale(.8);opacity:0}60%{transform:scale(1.06)}100%{transform:scale(1);opacity:1}}@keyframes fall{0%{transform:translateY(-20px) rotate(0);opacity:1}100%{transform:translateY(100vh) rotate(360deg);opacity:0}}
+.fb.r{animation:pop .35s ease-out}.hud{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;background:#fff;border-radius:10px;padding:6px 12px;margin:8px 0;font-size:16px;font-weight:700;color:#5a1578}
+.mile{background:#fff3c4;border:2px solid #e0b000;border-radius:10px;padding:8px 12px;margin:8px 0;font-weight:700;animation:pop .4s ease-out}.cf{position:fixed;top:0;font-size:26px;pointer-events:none;animation:fall 2.2s ease-in forwards;z-index:9}
+.stars{font-size:44px;letter-spacing:6px;color:#e0b000;text-align:center}.snd{background:none;border:0;font-size:22px;padding:0}
+.warn{color:#b33;font-weight:700}.qfig{display:block;max-width:100%;height:auto;margin:10px auto;border-radius:8px;border:1px solid #e3e8ef}.btn[disabled]{opacity:.35;cursor:not-allowed}</style></head><body><main id="app"></main>
+<script src="q1-en.js"></script>
+<script src="q2-en.js"></script><script src="q3-en.js"></script><script src="q4-en.js"></script><script src="q5-en.js"></script>
+<script src="img3-en.js"></script>
+<script>
+var LET=["A","B","C","D"];
+function ar(n){return String(n)}
+function isPast(q){return q.src.indexOf("First round")==0||q.src.indexOf("Second round")==0}
+function isSample(q){return q.src.indexOf("Guidance model")==0}
+var TYPES=[["all","All types (mixed)",function(q){return true}],["past","Past exam questions",function(q){return q.type=="past"}],["sample","Ministry guidance models",function(q){return q.type=="sample"}],["calc","Calculation problems",function(q){return q.calc||q.type=="calc"}],["illa","Explain why: choose the reason",function(q){return q.type=="illa"}],["eq","Complete the equation",function(q){return q.type=="eq"}],["tf","True or false",function(q){return q.kind=="tf"}],["practice","Explanation practice",function(q){return q.type=="practice"}]];
+var SOURCES=[["all","All sources",function(q){return true}],["past","Past exams (all)",isPast]];
+["2022","2023","2024","2025","2026"].forEach(function(y){SOURCES.push(["past"+y,"Exam "+y,function(q){return isPast(q)&&q.src.indexOf(y)>=0}])});
+SOURCES.push(["sample","Ministry guidance models (all)",isSample]);
+["2025","2026"].forEach(function(y){SOURCES.push(["sample"+y,"Ministry model "+y,function(q){return isSample(q)&&q.src.indexOf(y)>=0}])});
+SOURCES.push(["ext","Questions from external books",function(q){return q.src.indexOf("book")>0}]);
+SOURCES.push(["own","Practice written by Noor",function(q){return !isPast(q)&&!isSample(q)&&q.src.indexOf("book")<0}]);
+var CHAPS=[[0,"All chapters"],[1,"Chapter 1: Transition elements"],[2,"Chapter 2: Chemical analysis"],[3,"Chapter 3: Chemical equilibrium"],[4,"Chapter 4: Electrochemistry"],[5,"Chapter 5: Organic chemistry"]];
+var COUNTS=[10,20,30,999];
+var DISP=[3886,4258];BANK.forEach(function(q){var f=null;if(DISP.indexOf(q.id)>=0)f="keydiff";if(f)q.flag=f});
+var REVS=[["all","All questions"],["flag","⚠️ Flagged for review only"]];
+var FLAGWHY={disputed:"The answer here differs from the printed book key. Check it with the teacher.",keydiff:"This answer is printed on the ministry key, and the ministry key itself disagrees with the correct solution. Review it with the teacher."};
+var S={ch:0,t:"all",s:"all",r:"all",n:20,qs:null,i:0,pick:null,wrong:[],score:0,streak:0,best:0,pts:0,msg:"",mile:""};
+var PRAISE=["Nice one!","Spot on.","Correct!","Well done","Keep it going","Exactly right","Great work","You've got this","Perfect!","That's it","Excellent!","Right on target"];
+var GENTLE=["No worries, mistakes teach","Close. Read the correction","Good try, you'll get the next one","That's fine, read the reason and it will stick"];
+var MILES={3:"3 correct in a row! Going well 🔥",5:"5 in a row! You're on fire 🔥🔥",10:"10 in a row! A real champion 🏆"};
+var MUTE=false;try{MUTE=localStorage.getItem("qmute")=="1"}catch(e){}
+var AC=null;function beep(f,d,t){if(MUTE)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();var o=AC.createOscillator(),g=AC.createGain();o.type="sine";o.frequency.value=f;g.gain.value=.08;o.connect(g);g.connect(AC.destination);o.start(AC.currentTime+t);g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+t+d);o.stop(AC.currentTime+t+d)}catch(e){}}
+function sOK(){beep(660,.15,0);beep(880,.2,.12)}function sMile(){beep(660,.12,0);beep(880,.12,.1);beep(1100,.25,.2)}function sBad(){beep(300,.25,0)}
+function confetti(){var e=["🎉","⭐","✨","🎊"];for(var i=0;i<16;i++){var d=document.createElement("div");d.className="cf";d.textContent=e[i%4];d.style.left=Math.random()*95+"%";d.style.animationDelay=Math.random()*.5+"s";document.body.appendChild(d);setTimeout(function(x){return function(){x.remove()}}(d),3000)}}
+function rnd(a){return a[Math.floor(Math.random()*a.length)]}
+function rating(p){return p>=90?["Excellent",5]:p>=80?["Very good",4]:p>=65?["Good",4]:p>=50?["Fair",3]:p>=35?["Pass",2]:["Needs another round of study",1]}
+function find(a,k){return a.filter(function(x){return x[0]==k})[0]}
+function pool(){var t=find(TYPES,S.t)[2],s=find(SOURCES,S.s)[2];return BANK.filter(function(q){return (S.ch==0||q.ch==S.ch)&&t(q)&&s(q)&&(S.r=="all"||q.flag)})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),x=a[i];a[i]=a[j];a[j]=x}return a}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function rich(s){return esc(s)}
+function sel(id,list,val){return '<select id="'+id+'">'+list.map(function(x){return '<option value="'+x[0]+'"'+(x[0]==val?' selected':'')+'>'+x[1]+'</option>'}).join("")+'</select>'}
+function selc(id,list,val){var t=find(TYPES,S.t)[2],s=find(SOURCES,S.s)[2];return '<select id="'+id+'">'+list.map(function(x){var c=BANK.filter(function(q){return (S.ch==0||q.ch==S.ch)&&(id=="t"?x[2](q)&&s(q):t(q)&&x[2](q))}).length;return '<option value="'+x[0]+'"'+(x[0]==val?' selected':'')+'>'+x[1]+' ('+ar(c)+')'+'</option>'}).join("")+'</select>'}
+var NOTE='<div class="note">English version of the chemistry app. All five chapters are published, and the essay questions are being added. Past-exam question texts come from thanawiya-archive.com, and the answers and explanations are Noor\'s own solutions, not the ministry\'s official key. If an answer looks doubtful, check the book. Any question marked ⚠️ should be reviewed with the teacher, and you can bring them all up with the "Flagged for review only" filter.</div>';
+function home(){S.qs=null;var av=pool().length;
+ var h='<h1>Who Wins Chemistry</h1><p>'+ar(BANK.length)+' questions in English. Chemistry, Grade 12. Pick and start. Any wrong answer shows the correction and the reason.</p>'+
+ '<label>Chapter'+sel("ch",CHAPS,S.ch)+'</label><label>Question type'+selc("t",TYPES,S.t)+'</label><label>Question source'+selc("s",SOURCES,S.s)+'</label><label>Answer review'+sel("r",REVS,S.r)+'</label><label>Number of questions'+sel("n",COUNTS.map(function(c){return [c,c==999?"All":ar(c)]}),S.n)+'</label>'+
+ (av?'<p>Available: '+ar(av)+' questions</p>':'<p class="warn">No questions with these choices. Change the type, source or chapter and try again.</p>')+'<button class="btn" id="go"'+(av?'':' disabled')+'>Start</button>'+NOTE;
+ document.getElementById("app").innerHTML=h;
+ ["ch","t","s","n","r"].forEach(function(k){document.getElementById(k).onchange=function(e){S[k]=k=="ch"||k=="n"?Number(e.target.value):e.target.value;home()}});
+ document.getElementById("go").onclick=function(){if(av)start(shuffle(pool()).slice(0,S.n>=999?100000:S.n))}}
+function start(qs){S.qs=qs;S.i=0;S.pick=null;S.wrong=[];S.score=0;S.streak=0;S.best=0;S.pts=0;S.msg="";S.mile="";show()}
+function optTxt(q,k){return q.kind=="tf"?q.opts[k]:"("+LET[k]+") "+q.opts[k]}
+function show(){if(S.i>=S.qs.length)return result();var q=S.qs[S.i],d=S.pick!==null,ok=S.pick===q.ans;
+ var h='<p class="src">Question '+ar(S.i+1)+' of '+ar(S.qs.length)+' | '+esc(q.src)+' | '+(["","Chapter 1","Chapter 2","Chapter 3","Chapter 4","Chapter 5"][q.ch])+'</p>'+(q.flag?'<div class="flag">⚠️ Review with the teacher: '+FLAGWHY[q.flag]+'</div>':'')+'<div class="hud"><span>Score: '+ar(S.pts)+'</span><span>🔥 In a row: '+ar(S.streak)+'</span><button class="snd" id="sn" title="Sound">'+(MUTE?"🔇":"🔊")+'</button></div><div class="bar"><div style="width:'+(S.i/S.qs.length*100)+'%"></div></div><p class="stem">'+rich(q.stem)+'</p>'+(q.img&&window.IMGS&&IMGS[q.img]?'<img class="qfig" src="'+IMGS[q.img]+'" alt="Question figure">':'');
+ q.opts.forEach(function(o,k){var c="opt"+(d?(k==q.ans?" r":k==S.pick?" w":" d"):"");h+='<button class="'+c+'" data-k="'+k+'"><span class="l">'+(q.kind=="tf"?(k==0?"✓":"✗"):LET[k])+'</span><span>'+rich(o)+'</span></button>'});
+ if(d){h+='<div class="fb '+(ok?"r":"w")+'"><strong>'+(ok?S.msg+" +10 points":"Wrong answer. "+S.msg)+'</strong>'+(S.mile?'<div class="mile">'+S.mile+'</div>':"")+''+(ok?"":'<p><b>Your choice:</b> '+rich(optTxt(q,S.pick))+'</p><p><b>Correction:</b> '+rich(optTxt(q,q.ans))+'</p>')+(q.why?'<p><b>'+(ok?"Explanation":"Reason")+':</b> '+rich(q.why)+'</p>':"")+'</div><button class="btn" id="nx">'+(S.i+1>=S.qs.length?"See the result":"Next question")+'</button>'}
+ document.getElementById("app").innerHTML=h;window.scrollTo(0,0);document.getElementById("sn").onclick=function(){MUTE=!MUTE;try{localStorage.setItem("qmute",MUTE?"1":"0")}catch(e){}this.textContent=MUTE?"🔇":"🔊"};
+ if(!d)[].forEach.call(document.querySelectorAll(".opt"),function(b){b.onclick=function(){var k=Number(b.dataset.k);S.pick=k;S.mile="";if(k==q.ans){S.score++;S.pts+=10;S.streak++;if(S.streak>S.best)S.best=S.streak;S.msg=rnd(PRAISE);if(MILES[S.streak]){S.mile=MILES[S.streak]+" (+5 bonus points)";S.pts+=5;sMile();confetti()}else sOK()}else{S.wrong.push(q);S.streak=0;S.msg=rnd(GENTLE);sBad()}show()}});
+ else document.getElementById("nx").onclick=function(){S.pick=null;S.i++;show()}}
+function result(){var t=S.qs.length,p=t?Math.round(S.score/t*100):0,r=rating(p),st="";for(var i=0;i<5;i++)st+=i<r[1]?"★":"☆";
+ document.getElementById("app").innerHTML='<h1>Result</h1><div class="stars">'+st+'</div><h2>Grade: '+r[0]+'</h2><p>Correct answers: '+ar(S.score)+' of '+ar(t)+' ('+ar(p)+'%)</p><p>Points: <b>'+ar(S.pts)+'</b> (10 for each correct answer + 5 bonus for each milestone)</p><p>Longest run of correct answers: '+ar(S.best)+'</p><p>'+(p>=85?"Excellent. Your level is solid.":p>=60?"Good. Go back over the questions you got wrong.":"Another round of the explanations, then try again. You can do it.")+'</p>'+(S.wrong.length?'<button class="btn" id="rt">Retry the ones you got wrong ('+ar(S.wrong.length)+')</button>':"")+'<button class="btn sec" id="hm">Back to the menu</button>';
+ if(p>=60)confetti();if(S.wrong.length)document.getElementById("rt").onclick=function(){start(S.wrong.slice())};document.getElementById("hm").onclick=home}
+home();
+</script></body></html>
