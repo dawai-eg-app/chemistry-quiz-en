@@ -31,9 +31,9 @@ SOURCES.push(["ext","Questions from external books",function(q){return q.src.ind
 SOURCES.push(["own","Practice written by Noor",function(q){return !isPast(q)&&!isSample(q)&&q.src.indexOf("book")<0}]);
 var CHAPS=[[0,"All chapters"],[1,"Chapter 1: Transition elements"],[2,"Chapter 2: Chemical analysis"],[3,"Chapter 3: Chemical equilibrium"],[4,"Chapter 4: Electrochemistry"],[5,"Chapter 5: Organic chemistry"]];
 var COUNTS=[10,20,30,999];
-BANK.forEach(function(q){var f=null;if(q.src=="Mendeleev book")f="nokey";else f="solved";if(f)q.flag=f});
+var DISP=[];BANK.forEach(function(q){var f=null;if(DISP.indexOf(q.id)>=0)f="disputed";if(f)q.flag=f});
 var REVS=[["all","All questions"],["flag","⚠️ Flagged for review only"]];
-var FLAGWHY={nokey:"This book has no printed answer key. The answer is Noor's own solution.",solved:"Answer solved by Noor; there is no official key for it."};
+var FLAGWHY={disputed:"The answer here differs from the printed book key. Check it with the teacher."};
 var S={ch:0,t:"all",s:"all",r:"all",n:20,qs:null,i:0,pick:null,wrong:[],score:0,streak:0,best:0,pts:0,msg:"",mile:""};
 var PRAISE=["Nice one!","Spot on.","Correct!","Well done","Keep it going","Exactly right","Great work","You've got this","Perfect!","That's it","Excellent!","Right on target"];
 var GENTLE=["No worries, mistakes teach","Close. Read the correction","Good try, you'll get the next one","That's fine, read the reason and it will stick"];
