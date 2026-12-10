@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#5a1578"><title>Who Wins Chemistry - English</title>
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#5a1578"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><title>Who Wins Chemistry - English</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:#f4f1ec;color:#222;font-size:19px;line-height:1.6}
 main{max-width:720px;margin:0 auto;padding:16px}h1{margin:.3em 0;color:#5a1578;font-size:30px}h2{color:#5a1578;font-size:22px}
@@ -19,6 +19,7 @@ button{font:inherit;cursor:pointer}.btn{background:#5a1578;color:#fff;border:0;b
 <script src="q1-en.js"></script>
 <script src="q2-en.js"></script><script src="q3-en.js"></script><script src="q4-en.js"></script><script src="q5-en.js"></script><script src="q4b-en.js"></script><script src="q5b-en.js"></script>
 <script src="img3-en.js"></script>
+<script src="essen.js"></script>
 <script>
 var LET=["A","B","C","D"];
 function ar(n){return String(n)}
@@ -53,7 +54,7 @@ function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 function rich(s){return esc(s)}
 function sel(id,list,val){return '<select id="'+id+'">'+list.map(function(x){return '<option value="'+x[0]+'"'+(x[0]==val?' selected':'')+'>'+x[1]+'</option>'}).join("")+'</select>'}
 function selc(id,list,val){var t=find(TYPES,S.t)[2],s=find(SOURCES,S.s)[2];return '<select id="'+id+'">'+list.map(function(x){var c=BANK.filter(function(q){return (S.ch==0||q.ch==S.ch)&&(id=="t"?x[2](q)&&s(q):t(q)&&x[2](q))}).length;return '<option value="'+x[0]+'"'+(x[0]==val?' selected':'')+'>'+x[1]+' ('+ar(c)+')'+'</option>'}).join("")+'</select>'}
-var NOTE='<div class="note">English version of the chemistry app. All five chapters are published, and chapters 4 and 5 include the questions from the external books and the past exams. The essay questions are being added. Past-exam question texts come from thanawiya-archive.com, and the answers and explanations are Noor\'s own solutions, not the ministry\'s official key. If an answer looks doubtful, check the book. Any question marked ⚠️ should be reviewed with the teacher, and you can bring them all up with the "Flagged for review only" filter.</div>';
+var NOTE='<div class="note">English version of the chemistry app. All five chapters are published, and chapters 4 and 5 include the questions from the external books and the past exams. The essay questions are inside the app as well: open «Essay questions» from the top of the menu. Past-exam question texts come from thanawiya-archive.com, and the answers and explanations are Noor\'s own solutions, not the ministry\'s official key. If an answer looks doubtful, check the book. Any question marked ⚠️ should be reviewed with the teacher, and you can bring them all up with the "Flagged for review only" filter.</div>';
 function home(){S.qs=null;var av=pool().length;
  var h='<h1>Who Wins Chemistry</h1><p>'+ar(BANK.length)+' questions in English. Chemistry, Grade 12. Pick and start. Any wrong answer shows the correction and the reason.</p>'+
  '<label>Chapter'+sel("ch",CHAPS,S.ch)+'</label><label>Question type'+selc("t",TYPES,S.t)+'</label><label>Question source'+selc("s",SOURCES,S.s)+'</label><label>Answer review'+sel("r",REVS,S.r)+'</label><label>Number of questions'+sel("n",COUNTS.map(function(c){return [c,c==999?"All":ar(c)]}),S.n)+'</label>'+
@@ -74,4 +75,5 @@ function result(){var t=S.qs.length,p=t?Math.round(S.score/t*100):0,r=rating(p),
  document.getElementById("app").innerHTML='<h1>Result</h1><div class="stars">'+st+'</div><h2>Grade: '+r[0]+'</h2><p>Correct answers: '+ar(S.score)+' of '+ar(t)+' ('+ar(p)+'%)</p><p>Points: <b>'+ar(S.pts)+'</b> (10 for each correct answer + 5 bonus for each milestone)</p><p>Longest run of correct answers: '+ar(S.best)+'</p><p>'+(p>=85?"Excellent. Your level is solid.":p>=60?"Good. Go back over the questions you got wrong.":"Another round of the explanations, then try again. You can do it.")+'</p>'+(S.wrong.length?'<button class="btn" id="rt">Retry the ones you got wrong ('+ar(S.wrong.length)+')</button>':"")+'<button class="btn sec" id="hm">Back to the menu</button>';
  if(p>=60)confetti();if(S.wrong.length)document.getElementById("rt").onclick=function(){start(S.wrong.slice())};document.getElementById("hm").onclick=home}
 home();
-</script></body></html>
+if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(function(){})}
+</script><script src="essay-mode-en.js"></script></body></html>
