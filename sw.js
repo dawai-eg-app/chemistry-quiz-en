@@ -4,8 +4,8 @@
    must never delete the biology, physics, medicine or Quran caches.
    Files are cached one by one so a single missing file cannot stop the update. */
 var P="chem-en-";
-var C=P+"v2-offline";
-var F=["./","./index.html","./manifest.webmanifest","./icon.svg","./essay-mode-en.js","./essen.js","./img3-en.js","./q1-en.js","./q2-en.js","./q3-en.js","./q4-en.js","./q4b-en.js","./q5-en.js","./q5b-en.js"];
+var C=P+"v3-offline";
+var F=["./","./index.html","./manifest.webmanifest","./icon.svg","./icon-atom-192.png","./icon-atom-512.png","./essay-mode-en.js","./essen.js","./img3-en.js","./q1-en.js","./q2-en.js","./q3-en.js","./q4-en.js","./q4b-en.js","./q5-en.js","./q5b-en.js"];
 self.addEventListener("install",function(e){
   e.waitUntil(caches.open(C).then(function(c){
     return Promise.all(F.map(function(u){
