@@ -61,21 +61,7 @@ var BANK=(window.BANK||[]).concat([
 "ch": 5,
 "type": "past"
 },
-{
-"id": 4898,
-"src": "First round 2022",
-"stem": "The number of moles of hydrogen needed to convert 1 mol of diphenylacetylene into a saturated compound is equal to .......",
-"opts": [
-"4 mol",
-"5 mol",
-"6 mol",
-"8 mol"
-],
-"ans": 3,
-"why": "Diphenylacetylene is C₆H₅–C≡C–C₆H₅, that is C₁₄H₁₀. The saturated compound is C₁₄H₃₀, so the hydrogen needed is (30 − 10) ÷ 2 = 10 ÷ 2 = 5 mol for the two rings plus 3 mol for the triple bond, that is 8 mol in all.",
-"ch": 5,
-"type": "past"
-},
+
 {
 "id": 4899,
 "src": "First round 2022",
@@ -1041,7 +1027,7 @@ var BANK=(window.BANK||[]).concat([
 },
 {
 "id": 4964,
-"src": "Second round 2022",
+"src": "Second round 2022 + El-Wafi book",
 "stem": "An alcohol can be obtained from ethyne under suitable conditions by .......",
 "opts": [
 "hydration followed by oxidation",
@@ -5440,21 +5426,7 @@ var BANK=(window.BANK||[]).concat([
 "ch": 5,
 "type": "ext"
 },
-{
-"id": 5259,
-"src": "El-Wafi book",
-"stem": "Ethyl alcohol can be obtained from ethyne under suitable conditions by:",
-"opts": [
-"hydration then oxidation",
-"polymerisation then nitration",
-"polymerisation then alkylation",
-"hydration then reduction"
-],
-"ans": 3,
-"why": "Ethyne is hydrated to ethanal, and reducing the ethanal gives ethanol.",
-"ch": 5,
-"type": "ext"
-},
+
 {
 "id": 5260,
 "src": "El-Wafi book",
@@ -6117,7 +6089,7 @@ var BANK=(window.BANK||[]).concat([
 },
 {
 "id": 5304,
-"src": "El-Wafi book",
+"src": "First round 2022 + El-Wafi book + Mendeleev book",
 "stem": "The number of moles of hydrogen that must be added to 1 mol of diphenylacetylene, C₆H₅–C≡C–C₆H₅, to convert it into a saturated compound is:",
 "opts": [
 "4 mol",
@@ -6610,21 +6582,7 @@ var BANK=(window.BANK||[]).concat([
 "ch": 5,
 "type": "ext"
 },
-{
-"id": 5337,
-"src": "El-Wafi book",
-"stem": "What is the number of moles of hydrogen needed to saturate one mole of the compound diphenylacetylene, C₆H₅–C≡C–C₆H₅?",
-"opts": [
-"3",
-"4",
-"5",
-"8"
-],
-"ans": 3,
-"why": "Six moles saturate the two rings and two more saturate the triple bond, so eight in total.",
-"ch": 5,
-"type": "ext"
-},
+
 {
 "id": 5338,
 "src": "El-Wafi book",
@@ -6640,21 +6598,7 @@ var BANK=(window.BANK||[]).concat([
 "ch": 5,
 "type": "ext"
 },
-{
-"id": 5339,
-"src": "El-Wafi book",
-"stem": "Which of the following compounds burns so that one mole of it in excess oxygen gives 3 mol of water vapour and 3 mol of carbon dioxide?",
-"opts": [
-"propane",
-"cyclopropane",
-"propanol",
-"propyne"
-],
-"ans": 1,
-"why": "Three carbons and six hydrogens means C₃H₆, and cyclopropane is the saturated ring of that formula.",
-"ch": 5,
-"type": "ext"
-},
+
 {
 "id": 5340,
 "src": "El-Wafi book",
@@ -8950,21 +8894,7 @@ var BANK=(window.BANK||[]).concat([
 "ch": 5,
 "type": "ext"
 },
-{
-"id": 5493,
-"src": "El-Wafi book",
-"stem": "What is the structural formula of the compound produced by the reaction of the oxidation product of ethyl alcohol with the reduction product of benzoic acid?",
-"opts": [
-"C₆H₅CH₂OCOCH₃",
-"C₆H₅CH₂COOCH₃",
-"C₆H₅OCOCH₃",
-"CH₃COOC₆H₅"
-],
-"ans": 0,
-"why": "Oxidising ethanol gives acetic acid, reducing benzoic acid gives benzyl alcohol, and their esterification gives benzyl ethanoate, C₆H₅CH₂OCOCH₃.",
-"ch": 5,
-"type": "ext"
-},
+
 {
 "id": 5494,
 "src": "El-Wafi book",
@@ -9475,21 +9405,7 @@ var BANK=(window.BANK||[]).concat([
 "ch": 5,
 "type": "ext"
 },
-{
-"id": 5528,
-"src": "El-Wafi book",
-"stem": "Which of the following operations expresses the correct order for obtaining propane from the compound CH₃CH₂COOCH₂CH₂CH₃?",
-"opts": [
-"alkaline hydrolysis - dry distillation - catalytic hydrogenation",
-"alkaline hydrolysis - dehydration - catalytic hydrogenation",
-"acid hydrolysis - oxidation - dehydration",
-"acid hydrolysis - reduction - dehydration"
-],
-"ans": 1,
-"why": "Hydrolysis gives propanol, dehydrating the propanol gives propene, and hydrogenating the propene gives propane.",
-"ch": 5,
-"type": "ext"
-},
+
 {
 "id": 5529,
 "src": "El-Wafi book",
@@ -9822,7 +9738,7 @@ var BANK=(window.BANK||[]).concat([
 },
 {
 "id": 5551,
-"src": "El-Wafi book",
+"src": "El-Wafi book + Mendeleev book",
 "stem": "Which of the following is the most acidic?",
 "opts": [
 "C₆H₅COOH",
@@ -10495,21 +10411,7 @@ var BANK=(window.BANK||[]).concat([
 "ch": 5,
 "type": "ext"
 },
-{
-"id": 5596,
-"src": "Mendeleev book",
-"stem": "Which of the following is the most acidic?",
-"opts": [
-"CH₃CH₂COOH",
-"CH₃(CH₂)₂COOH",
-"CH₃COOH",
-"C₆H₅COOH"
-],
-"ans": 3,
-"why": "Benzoic acid is the strongest of the four, because the ring withdraws electrons and stabilises the carboxylate ion.",
-"ch": 5,
-"type": "ext"
-},
+
 {
 "id": 5597,
 "src": "Mendeleev book",
@@ -10557,7 +10459,7 @@ var BANK=(window.BANK||[]).concat([
 },
 {
 "id": 5600,
-"src": "Mendeleev book",
+"src": "Mendeleev book + El-Wafi book",
 "stem": "Which of the following compounds burns so that one mole of it in excess oxygen gives 3 mol of water vapour and 3 mol of CO₂ gas?",
 "opts": [
 "propane",
@@ -19030,21 +18932,7 @@ var BANK=(window.BANK||[]).concat([
 "ch": 5,
 "type": "ext"
 },
-{
-"id": 6165,
-"src": "Mendeleev book",
-"stem": "The number of moles of hydrogen that must be added to 1 mol of diphenylacetylene to convert it into a saturated compound equals ...",
-"opts": [
-"8 mol",
-"4 mol",
-"5 mol",
-"6 mol"
-],
-"ans": 0,
-"why": "Two rings need six moles and the triple bond two more, eight in all.",
-"ch": 5,
-"type": "ext"
-},
+
 {
 "id": 6166,
 "src": "Mendeleev book",
