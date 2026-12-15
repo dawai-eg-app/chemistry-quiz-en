@@ -1601,21 +1601,7 @@ var BANK=(window.BANK||[]).concat([
 "ch": 2,
 "type": "ext"
 },
-{
-"id": 1092,
-"src": "Mendeleev book",
-"stem": "Four solutions produced by dissolving equal masses of different substances in distilled water, all of the same volume. Which of these solutions has the lowest molar concentration? (Ca = 40, K = 39, O = 16, H = 1, Li = 7, Na = 23, Cl = 35.5)",
-"opts": [
-"LiCl",
-"NaCl",
-"KOH",
-"Ca(OH)₂"
-],
-"ans": 3,
-"why": "The number of moles = mass ÷ molar mass, and the masses are equal, so the lowest concentration belongs to the largest molar mass. Ca(OH)₂ has a molar mass of 74, the largest of them.",
-"ch": 2,
-"type": "ext"
-},
+
 {
 "id": 1093,
 "src": "Mendeleev book",
@@ -9988,7 +9974,7 @@ var BANK=(window.BANK||[]).concat([
 },
 {
 "id": 4442,
-"src": "Guidance model 2026",
+"src": "Guidance model 2026 + Mendeleev book",
 "stem": "Four solutions produced by dissolving equal masses of four different substances in distilled water, all of them having the same volume. Which of these solutions has the lowest concentration? [Ca = 40 , K = 39 , O = 16 , H = 1 , Li = 7 , Na = 23 , Cl = 35.5]",
 "opts": [
 "LiCl",

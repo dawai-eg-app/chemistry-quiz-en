@@ -915,21 +915,7 @@ var BANK=(window.BANK||[]).concat([
 "ch": 1,
 "type": "practice"
 },
-{
-"id": 62,
-"src": "Practice",
-"stem": "Which of the following processes increases the size of the ore grains?",
-"opts": [
-"Crushing",
-"Concentration",
-"Sintering",
-"Roasting"
-],
-"ans": 2,
-"why": "Sintering increases the size of the ore grains by gathering the fine grains together by heating.",
-"ch": 1,
-"type": "practice"
-},
+
 {
 "id": 63,
 "src": "Practice",
