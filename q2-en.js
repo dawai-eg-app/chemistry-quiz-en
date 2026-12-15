@@ -9747,6 +9747,21 @@ var BANK=(window.BANK||[]).concat([
 "type": "sample"
 },
 {
+"id": 7052,
+"src": "Guidance model 2026",
+"stem": "Hydrochloric acid solution was added to three solid salts (X), (Y) and (Z), each on its own, and the results were: • (X): a gas evolved that does not change the colour of acidified potassium permanganate solution. • (Y): a suspension formed in the solution, together with a gas that affects acidified potassium permanganate solution. • (Z): neither did the colour of the solution change nor did a gas evolve. Which of the following is correct about the salts (X), (Y) and (Z)?",
+"opts": [
+"Salt (X): silver bicarbonate, salt (Y): sodium thiosulphate, salt (Z): sodium nitrate",
+"Salt (X): sodium sulphite, salt (Y): sodium nitrate, salt (Z): sodium nitrite",
+"Salt (X): sodium carbonate, salt (Y): sodium thiosulphate, salt (Z): sodium sulphide",
+"Salt (X): sodium nitrate, salt (Y): sodium nitrite, salt (Z): sodium chloride"
+],
+"ans": 0,
+"why": "Salt (X) gives a gas that does not affect permanganate, which is carbon dioxide; salt (Y) gives a suspension of sulphur together with a gas that affects permanganate, which is sulphur dioxide from the thiosulphate; and salt (Z) does not react, so it is sodium nitrate.",
+"ch": 2,
+"type": "sample"
+},
+{
 "id": 4426,
 "src": "Guidance model 2026",
 "stem": "Which of the following pairs of salts can hydrochloric acid be used to distinguish between?",
