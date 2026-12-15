@@ -1634,7 +1634,7 @@ var BANK=(window.BANK||[]).concat([
 },
 {
 "id": 1095,
-"src": "Mendeleev book",
+"src": "Mendeleev book + Guidance model 2026",
 "stem": "14.3 g of hydrated sodium carbonate Na₂CO₃.10H₂O was dissolved in water to form 500 mL of solution. On titrating 25 mL of this solution with 25 mL of hydrochloric acid, which of the following expresses the concentration of the hydrochloric acid? (Na = 23, C = 12, O = 16, H = 1)",
 "opts": [
 "0.1 M",
