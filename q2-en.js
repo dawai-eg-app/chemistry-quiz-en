@@ -4988,9 +4988,10 @@ var BANK=(window.BANK||[]).concat([
 "34.84 mL"
 ],
 "ans": 0,
-"why": "The moles of AgCl = 2.5 ÷ 143.5 = 17.42 mmol, the same as the moles of HCl in 50 mL, so the concentration of the acid = 0.3484 M. In 500 mL there is 174.2 mmol, so the volume of KOH = 174.2 ÷ 0.5 = 348.4 mL.",
+"why": "The moles of AgCl = 2.5 ÷ 143.5 = 17.42 mmol, the same as the moles of HCl in 50 mL, so the concentration of the acid = 0.3484 M. In 500 mL there is 174.2 mmol, so the volume of KOH = 174.2 ÷ 0.5 = 348.4 mL.\n\nMendeleev answer-key review: Calculating from the question as written gives 34.84 mL (option D), not 348.4 mL. Perhaps the book's KOH concentration should be 0.05 M. Please check with the teacher.",
 "ch": 2,
-"type": "ext"
+"type": "ext",
+"flag": "rev"
 },
 {
 "id": 1810,

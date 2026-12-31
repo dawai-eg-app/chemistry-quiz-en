@@ -58,7 +58,8 @@ var BANK=(window.BANK||[]).concat([
 "ans": 1,
 "why": "X³⁺ = [Ar]3d⁶ means X is Co (27), because Co loses 3 electrons and becomes 3d⁶. The other uses belong to other elements: car springs are made of steel alloys (Fe and V), fungicides use CuSO₄, and hydrogenation of oils uses nickel (Ni). So the suitable choice for cobalt is batteries. (Review with the teacher: this choice follows the exam answer key, while a traditional dry cell uses MnO₂, not Co.)",
 "ch": 1,
-"type": "past"
+"type": "past",
+"flag": "disputed"
 },
 {
 "id": 5,
@@ -2025,9 +2026,10 @@ var BANK=(window.BANK||[]).concat([
 "Copper"
 ],
 "ans": 0,
-"why": "The number of single electrons in the Cr atom is 6 and in Cr²⁺ is 4, so they are not equal. For Mn (5 and 5), Zn (0 and 0) and Cu (1 and 1) they are equal.",
+"why": "The number of single electrons in the Cr atom is 6 and in Cr²⁺ is 4, so they are not equal. For Mn (5 and 5), Zn (0 and 0) and Cu (1 and 1) they are equal.\n\nMendeleev answer-key review: In this wording, zinc is the exception because it is not a transition element, but the app selected chromium. Please check with the teacher.",
 "ch": 1,
-"type": "ext"
+"type": "ext",
+"flag": "rev"
 },
 {
 "id": 1568,
@@ -3107,7 +3109,8 @@ var BANK=(window.BANK||[]).concat([
 "ans": 0,
 "why": "A is Cr (Cr³⁺: 3d³), and Cr₂O₃ is a green pigment used in paints, rubber and cosmetics.",
 "ch": 1,
-"type": "ext"
+"type": "ext",
+"flag": "disputed"
 },
 {
 "id": 3273,
@@ -4142,7 +4145,8 @@ var BANK=(window.BANK||[]).concat([
 "ans": 0,
 "why": "X = V and Y = Co (each has 3 single electrons, and Co is denser with fewer states). V³⁺ (3d²) has two and Co³⁺ (3d⁶) has four, so the moment of X³⁺ < Y³⁺, and cobalt is used in magnets. Dental implants and sun protection belong to titanium.",
 "ch": 1,
-"type": "ext"
+"type": "ext",
+"flag": "disputed"
 },
 {
 "id": 3342,
@@ -4712,7 +4716,8 @@ var BANK=(window.BANK||[]).concat([
 "ans": 0,
 "why": "First stage: C + O2 → CO2. Second stage: CO2 + C → 2CO, which is the reducing agent.",
 "ch": 1,
-"type": "ext"
+"type": "ext",
+"flag": "disputed"
 },
 {
 "id": 3380,
@@ -4967,7 +4972,8 @@ var BANK=(window.BANK||[]).concat([
 "ans": 0,
 "why": "Cementite is iron carbide Fe₃C (an intermetallic compound / cementite phase in steel) produced by the combination of iron with carbon, preceded by preparing the magnetite ore by concentration and then reducing it to iron.",
 "ch": 1,
-"type": "ext"
+"type": "ext",
+"flag": "disputed"
 },
 {
 "id": 3397,
@@ -6617,7 +6623,8 @@ var BANK=(window.BANK||[]).concat([
 "ans": 2,
 "why": "Official key: (C) Z²⁺ = [Ne] , 3s² , 3p⁶ (like Mg²⁺). Note: option (A) X³⁺ has the same configuration [Ne] , 3s² , 3p⁶ (like Al³⁺) and is also the ion of a non-transition element, so the question has two correct answers. Review it with the teacher.",
 "ch": 1,
-"type": "sample"
+"type": "sample",
+"flag": "keydiff"
 },
 {
 "id": 4131,
@@ -6632,7 +6639,8 @@ var BANK=(window.BANK||[]).concat([
 "ans": 1,
 "why": "Official key: (B) [₁₈Ar] with the use 'a catalyst in the contact process' = V₂O₅, in which V⁵⁺ has the configuration [₁₈Ar]. Option (A) is also arguable: [₁₈Ar] , 3d³ is Mn⁴⁺, and MnO₂ is in fact used in the dry cell. Review it with the teacher.",
 "ch": 1,
-"type": "sample"
+"type": "sample",
+"flag": "keydiff"
 },
 {
 "id": 4132,
@@ -6647,7 +6655,8 @@ var BANK=(window.BANK||[]).concat([
 "ans": 1,
 "why": "Official key: (B) X⁶⁺. But the element with two single electrons at +3 is vanadium V³⁺ = 3d², and vanadium loses all its third-level electrons at +5 (becoming [₁₈Ar]), not at +6, so the logical answer is (C) X⁵⁺. Review it with the teacher.",
 "ch": 1,
-"type": "sample"
+"type": "sample",
+"flag": "keydiff"
 },
 {
 "id": 4133,
@@ -6662,7 +6671,8 @@ var BANK=(window.BANK||[]).concat([
 "ans": 2,
 "why": "Official key: (C) X³⁺ ⟶ X⁴⁺. But the question does not specify the element, so more than one change could be correct depending on which element is meant (for example Mn³⁺ ⟶ Mn⁴⁺ is easy, and Fe²⁺ ⟶ Fe³⁺ is easy too). Review it with the teacher.",
 "ch": 1,
-"type": "sample"
+"type": "sample",
+"flag": "keydiff"
 },
 {
 "id": 4134,
@@ -6677,7 +6687,8 @@ var BANK=(window.BANK||[]).concat([
 "ans": 2,
 "why": "Official key: (C) the maximum oxidation state of (Y) is higher than that of (X). But if (X) is copper (one single electron) then (Y) has two single electrons = titanium or nickel, and in both cases the effective nuclear charge of (Y) is also smaller than that of (X) (option B), so the question has two correct answers. Review it with the teacher.",
 "ch": 1,
-"type": "sample"
+"type": "sample",
+"flag": "keydiff"
 },
 {
 "id": 4135,
@@ -6692,7 +6703,8 @@ var BANK=(window.BANK||[]).concat([
 "ans": 0,
 "why": "Official key: (A) Z²⁺ > Y²⁺ > X²⁺. But the mass order (Y < Z < X) for elements at the end of the series does not give this order under any sensible configuration (for example Ni, Cu and Zn give Y²⁺ > Z²⁺ > X²⁺). Review it with the teacher.",
 "ch": 1,
-"type": "sample"
+"type": "sample",
+"flag": "keydiff"
 },
 {
 "id": 4136,
@@ -6707,7 +6719,8 @@ var BANK=(window.BANK||[]).concat([
 "ans": 3,
 "why": "Official key: (D) the alloy formed from the element between them together with carbon is characterised by hardness (steel). But the question says (X) and (Y) are successive, in which case there is no element between them, so the wording is contradictory. Review it with the teacher.",
 "ch": 1,
-"type": "sample"
+"type": "sample",
+"flag": "keydiff"
 },
 {
 "id": 4113,
@@ -6886,10 +6899,11 @@ var BANK=(window.BANK||[]).concat([
 "(Y) non-transition : used in soft-drink cans"
 ],
 "ans": 2,
-"why": "Read the two graphs in the book: (Y) is the transition element (its ionisation potentials rise gradually across the shells), and one of its alloys is used in railway lines. The key answer is (C).",
+"why": "Read the two graphs in the book: (Y) is the transition element (its ionisation potentials rise gradually across the shells), and one of its alloys is used in railway lines. The key answer is (C).\n\nTeacher's note: Option (B) also describes (X) correctly as a non-transition element used in aircraft, so the question has more than one possible answer and the key preferred (C).",
 "ch": 1,
 "type": "sample",
-"flag": "fig"
+"flag": "fig",
+"reviewFlag": "keydiff"
 },
 {
 "id": 4139,
@@ -6918,10 +6932,11 @@ var BANK=(window.BANK||[]).concat([
 "Compound (C) reacts with dilute hydrochloric acid to give compound (B)."
 ],
 "ans": 1,
-"why": "The key answer is (B): iron and iron(II) compounds both react with concentrated sulphuric acid, which acts as an oxidising acid and gives a mixture of iron(II) and iron(III) sulphates. Follow the scheme in the book for the other choices.",
+"why": "The key answer is (B): iron and iron(II) compounds both react with concentrated sulphuric acid, which acts as an oxidising acid and gives a mixture of iron(II) and iron(III) sulphates. Follow the scheme in the book for the other choices.\n\nTeacher's note: Fe₃O₄ contains both iron(II) and iron(III), so concentrated sulphuric acid gives a mixture of iron(II) and iron(III) sulphates. Iron (A) alone gives iron(III) sulphate with the concentrated acid, and option (D) is also chemically correct (Fe₂O₃ + dilute HCl = FeCl₃ = B). Please check with the teacher.",
 "ch": 1,
 "type": "sample",
-"flag": "fig"
+"flag": "fig",
+"reviewFlag": "keydiff"
 },
 {
 "id": 4141,
